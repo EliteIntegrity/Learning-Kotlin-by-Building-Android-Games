@@ -1,0 +1,20 @@
+# lkbbag_atlas.txt — copy this file into your project's assets folder.
+#
+# Format (one sprite per line):  name, x, y, width, height
+# Coordinates are pixels inside lkbbag_texture.png. Lines starting with # are ignored.
+
+basket, 0, 0, 16, 16
+apple, 16, 0, 16, 16
+grass, 0, 16, 16, 16
+wall, 16, 16, 16, 16
+player_0, 0, 32, 80, 96
+player_1, 80, 32, 80, 96
+player_2, 160, 32, 80, 96
+player_3, 240, 32, 80, 96
+player_4, 320, 32, 80, 96
+player_5, 400, 32, 80, 96
+spaceship, 0, 128, 16, 16
+alienship, 16, 128, 16, 16
+
+
+
